@@ -1,0 +1,6 @@
+evidence_type,method,IRR,low_95,high_95
+Model estimate,Model (Wald CI),1.8936575183273154,1.6854519169228743,2.1275829709010075
+Model estimate,"Storm bootstrap (1000 refits, 0 failed)",1.87571937117395,1.5424403848782584,2.2620196912084927
+Model estimate,Leave-one-storm-out (min to max),1.8936575183273154,1.765033384148781,1.9942477825018046
+Model estimate,"Observed storm multipliers: actual / model no-snow expectation (median, min to max)",1.87458660326427,1.288404360753221,2.7665245202558637
+Model estimate,"Phase 4 inference model (month + weekday, HAC), for comparison",1.82,1.48,2.24

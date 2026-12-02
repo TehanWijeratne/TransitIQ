@@ -1,0 +1,24 @@
+{
+  "seed": 42,
+  "heat_decision": "observed_only",
+  "heat_rules_passed": {
+    "F1": true,
+    "F2": true,
+    "F3": false,
+    "T1": true,
+    "T2": false,
+    "T3": false
+  },
+  "heat_first_spell_lr_p": 2.525022067297744e-09,
+  "heat_first_spell_delta_aic": -33.51956023933394,
+  "snow_storm_bootstrap_refits": 1000,
+  "snow_storm_bootstrap_failed": 0,
+  "route_backtest_mean_cov80": {
+    "bus": 0.642,
+    "streetcar": 0.536
+  },
+  "route_backtest_mean_cov95": {
+    "bus": 0.818,
+    "streetcar": 0.736
+  }
+}

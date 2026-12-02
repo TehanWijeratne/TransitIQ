@@ -1,0 +1,145 @@
+mode,line,windows,median_2025_based,actual_2026_mean,cov80,cov95,below_80,above_80,evidence_type
+bus,100 FLEMINGDON PARK,10,54.0,45.4,0.5,0.7,0.5,0.0,Model estimate
+bus,101 DOWNSVIEW PARK,10,5.0,14.7,0.4,0.6,0.0,0.6,Model estimate
+bus,102 MARKHAM ROAD,10,91.0,90.7,0.9,1.0,0.0,0.1,Model estimate
+bus,104 FAYWOOD,10,10.0,9.6,0.8,1.0,0.1,0.1,Model estimate
+bus,105 DUFFERIN NORTH,10,11.0,7.0,0.8,1.0,0.2,0.0,Model estimate
+bus,106 SENTINEL,10,13.0,13.5,0.7,0.9,0.1,0.2,Model estimate
+bus,108 DRIFTWOOD,10,25.0,25.8,0.6,0.9,0.2,0.2,Model estimate
+bus,109 RANEE,10,14.0,12.1,0.7,0.9,0.3,0.0,Model estimate
+bus,11 BAYVIEW,10,26.0,26.5,0.6,0.9,0.2,0.2,Model estimate
+bus,110 ISLINGTON SOUTH,10,27.0,23.0,0.8,0.9,0.2,0.0,Model estimate
+bus,111 EAST MALL,10,18.0,14.9,0.8,1.0,0.2,0.0,Model estimate
+bus,112 WEST MALL,10,27.0,28.0,0.9,1.0,0.1,0.0,Model estimate
+bus,113 DANFORTH,10,14.0,14.5,0.9,1.0,0.0,0.1,Model estimate
+bus,114 QUEENS QUAY EAST,10,19.0,20.6,0.7,0.8,0.1,0.2,Model estimate
+bus,116 MORNINGSIDE,10,73.0,74.7,0.7,1.0,0.1,0.2,Model estimate
+bus,118 THISTLE DOWN,10,11.0,13.9,0.8,1.0,0.0,0.2,Model estimate
+bus,12 KINGSTON ROAD,10,35.0,30.3,0.5,0.7,0.4,0.1,Model estimate
+bus,121 ESPLANADE-RIVER,10,16.0,9.1,0.3,0.4,0.7,0.0,Model estimate
+bus,122 GRAYDON HALL,10,20.0,16.4,0.7,1.0,0.3,0.0,Model estimate
+bus,123 SHERWAY,10,31.0,31.0,0.7,0.9,0.1,0.2,Model estimate
+bus,124 SUNNYBROOK,10,12.0,9.3,0.6,0.8,0.4,0.0,Model estimate
+bus,125 DREWRY,10,9.0,8.7,0.9,0.9,0.1,0.0,Model estimate
+bus,129 MCCOWAN NORTH,10,40.0,35.4,0.7,1.0,0.3,0.0,Model estimate
+bus,13 AVENUE ROAD,10,9.0,10.9,0.8,1.0,0.0,0.2,Model estimate
+bus,130 MIDDLEFIELD,10,17.0,22.9,0.6,0.8,0.0,0.4,Model estimate
+bus,131 NUGGET,10,32.0,27.5,0.8,0.9,0.2,0.0,Model estimate
+bus,133 NEILSON,10,47.0,49.3,0.8,0.9,0.1,0.1,Model estimate
+bus,134 PROGRESS,10,20.0,16.9,0.6,0.8,0.3,0.1,Model estimate
+bus,14 GLENCAIRN,10,13.0,13.7,0.7,0.9,0.1,0.2,Model estimate
+bus,149 ETOBICOKE-BLOOR,10,12.0,7.9,0.7,1.0,0.3,0.0,Model estimate
+bus,154 CURRAN HALL,10,17.0,19.1,0.9,1.0,0.0,0.1,Model estimate
+bus,16 MCCOWAN,10,26.0,26.7,0.7,0.9,0.0,0.3,Model estimate
+bus,160 BATHURST NORTH,10,22.0,11.7,0.2,0.5,0.8,0.0,Model estimate
+bus,161 ROGERS ROAD,10,24.0,27.7,0.8,0.9,0.1,0.1,Model estimate
+bus,165 WESTON ROAD NORTH,10,76.0,58.2,0.3,0.7,0.7,0.0,Model estimate
+bus,168 SYMINGTON,10,21.0,22.4,0.9,1.0,0.0,0.1,Model estimate
+bus,169 HUNTINGWOOD,10,14.0,9.1,0.5,0.8,0.5,0.0,Model estimate
+bus,17 BIRCHMOUNT,10,21.0,24.0,0.4,0.8,0.2,0.4,Model estimate
+bus,185 SHEPPARD CENTRAL,10,11.0,8.7,0.8,0.8,0.2,0.0,Model estimate
+bus,19 BAY,10,15.0,11.7,0.8,0.9,0.2,0.0,Model estimate
+bus,20 CLIFFSIDE,10,17.0,17.9,0.9,0.9,0.1,0.0,Model estimate
+bus,21 BRIMLEY,10,28.0,20.4,0.4,0.6,0.6,0.0,Model estimate
+bus,22 COXWELL,10,14.0,13.1,0.9,0.9,0.1,0.0,Model estimate
+bus,23 DAWES,10,15.0,12.0,0.8,0.8,0.2,0.0,Model estimate
+bus,24 VICTORIA PARK,10,58.0,53.5,0.7,1.0,0.3,0.0,Model estimate
+bus,25 DON MILLS,10,74.0,69.3,0.8,0.9,0.1,0.1,Model estimate
+bus,26 DUPONT,10,15.0,16.1,0.9,1.0,0.0,0.1,Model estimate
+bus,27 JANE SOUTH,10,0.0,22.6,0.1,0.1,0.0,0.9,Model estimate
+bus,29 DUFFERIN,10,93.0,78.2,0.5,0.7,0.4,0.1,Model estimate
+bus,300 BLOOR-DANFORTH,10,33.0,34.6,0.6,1.0,0.2,0.2,Model estimate
+bus,31 GREENWOOD,10,16.0,9.5,0.4,0.8,0.6,0.0,Model estimate
+bus,32 EGLINTON WEST,10,133.0,45.7,0.1,0.1,0.9,0.0,Model estimate
+bus,320 YONGE,10,36.0,35.9,0.4,0.7,0.3,0.3,Model estimate
+bus,34 EGLINTON EAST,10,66.0,52.1,0.5,0.9,0.5,0.0,Model estimate
+bus,35 JANE,10,67.0,74.5,0.7,0.9,0.0,0.3,Model estimate
+bus,36 FINCH WEST,10,94.0,35.7,0.0,0.0,1.0,0.0,Model estimate
+bus,37 ISLINGTON,10,49.0,47.3,1.0,1.0,0.0,0.0,Model estimate
+bus,38 HIGHLAND CREEK,10,50.0,44.8,0.6,0.9,0.4,0.0,Model estimate
+bus,39 FINCH EAST,10,50.0,49.7,0.7,0.9,0.2,0.1,Model estimate
+bus,40 JUNCTION-DUNDAS WES,10,22.0,25.5,0.8,0.8,0.0,0.2,Model estimate
+bus,41 KEELE,10,51.0,64.5,0.5,0.8,0.0,0.5,Model estimate
+bus,42 CUMMER,10,23.0,21.8,0.8,0.8,0.1,0.1,Model estimate
+bus,43 KENNEDY,10,56.0,48.2,0.3,0.8,0.5,0.2,Model estimate
+bus,44 KIPLING SOUTH,10,36.0,23.2,0.1,0.6,0.9,0.0,Model estimate
+bus,45 KIPLING,10,33.0,37.4,0.8,1.0,0.0,0.2,Model estimate
+bus,46 MARTIN GROVE,10,17.0,14.8,0.9,0.9,0.1,0.0,Model estimate
+bus,47 LANSDOWNE,10,61.0,58.9,0.9,1.0,0.1,0.0,Model estimate
+bus,51 LESLIE,10,19.0,26.7,0.4,0.6,0.0,0.6,Model estimate
+bus,52 LAWRENCE WEST,10,123.0,98.1,0.3,0.8,0.7,0.0,Model estimate
+bus,53 STEELES EAST,10,67.0,67.3,0.3,0.5,0.4,0.3,Model estimate
+bus,54 LAWRENCE EAST,10,86.0,63.5,0.2,0.4,0.8,0.0,Model estimate
+bus,56 LEASIDE,10,18.0,2.9,0.0,0.1,0.9,0.1,Model estimate
+bus,57 MIDLAND,10,20.0,23.9,0.5,0.8,0.1,0.4,Model estimate
+bus,59 MAPLE LEAF,10,15.0,14.8,0.5,0.7,0.3,0.2,Model estimate
+bus,60 STEELES WEST,10,35.0,37.2,0.5,0.9,0.2,0.3,Model estimate
+bus,600,10,26.0,25.7,0.7,0.9,0.2,0.1,Model estimate
+bus,61 AVENUE ROAD NORTH,10,10.0,11.9,0.7,0.9,0.0,0.3,Model estimate
+bus,62 MORTIMER,10,13.0,12.2,1.0,1.0,0.0,0.0,Model estimate
+bus,63 OSSINGTON,10,74.0,77.2,1.0,1.0,0.0,0.0,Model estimate
+bus,64 MAIN,10,36.0,35.4,0.9,1.0,0.0,0.1,Model estimate
+bus,65 PARLIAMENT,10,20.0,23.0,0.7,0.8,0.0,0.3,Model estimate
+bus,66 PRINCE EDWARD,10,10.0,12.3,0.9,1.0,0.0,0.1,Model estimate
+bus,67 PHARMACY,10,17.0,15.2,0.9,0.9,0.1,0.0,Model estimate
+bus,68 WARDEN,10,40.0,31.5,0.6,0.7,0.4,0.0,Model estimate
+bus,69 WARDEN SOUTH,10,23.0,17.5,0.3,0.6,0.5,0.2,Model estimate
+bus,7 BATHURST,10,90.0,82.2,0.8,1.0,0.2,0.0,Model estimate
+bus,70 O'CONNOR,10,17.0,22.4,0.4,0.6,0.2,0.4,Model estimate
+bus,71 RUNNYMEDE,10,15.0,18.3,0.7,1.0,0.0,0.3,Model estimate
+bus,72 PAPE,10,42.0,56.0,0.6,0.6,0.0,0.4,Model estimate
+bus,73 ROYAL YORK,10,26.0,27.6,0.6,0.8,0.2,0.2,Model estimate
+bus,75 SHERBOURNE,10,37.0,35.8,0.6,0.9,0.2,0.2,Model estimate
+bus,76 ROYAL YORK SOUTH,10,20.0,17.8,0.6,0.9,0.3,0.1,Model estimate
+bus,78 ST. ANDREWS,10,10.0,11.8,0.9,1.0,0.0,0.1,Model estimate
+bus,79 SCARLETT ROAD,10,21.0,22.2,0.9,0.9,0.0,0.1,Model estimate
+bus,8 BROADVIEW,10,14.0,10.8,0.7,0.9,0.2,0.1,Model estimate
+bus,80 QUEENSWAY,10,20.0,14.4,0.7,0.9,0.3,0.0,Model estimate
+bus,83 JONES,10,9.0,9.5,0.8,1.0,0.1,0.1,Model estimate
+bus,84 SHEPPARD WEST,10,51.0,48.8,0.7,0.8,0.2,0.1,Model estimate
+bus,85 SHEPPARD EAST,10,74.0,65.4,0.7,0.9,0.3,0.0,Model estimate
+bus,86 SCARBOROUGH,10,69.0,73.4,1.0,1.0,0.0,0.0,Model estimate
+bus,88 SOUTH LEASIDE,10,16.0,13.3,0.8,1.0,0.2,0.0,Model estimate
+bus,89 WESTON,10,50.0,58.7,0.6,0.8,0.0,0.4,Model estimate
+bus,9 BELLAMY,10,18.0,17.1,0.9,1.0,0.1,0.0,Model estimate
+bus,90 VAUGHAN,10,18.0,21.6,0.8,0.9,0.0,0.2,Model estimate
+bus,900 AIRPORT EXPRESS,10,29.0,34.3,0.5,0.7,0.2,0.3,Model estimate
+bus,902 MARKHAM RD EXPRESS,10,25.0,26.8,0.5,0.9,0.2,0.3,Model estimate
+bus,903 KENNEDY SCARBOROUG,10,39.0,22.5,0.3,0.3,0.7,0.0,Model estimate
+bus,904 SHEPPARD-KENNEDY E,10,41.0,32.7,0.7,0.9,0.3,0.0,Model estimate
+bus,905 EGLINTON EAST EXPR,10,24.0,25.1,0.4,0.9,0.3,0.3,Model estimate
+bus,91 WOODBINE,10,17.0,13.3,0.5,0.8,0.4,0.1,Model estimate
+bus,92 WOODBINE SOUTH,10,12.0,9.1,0.8,0.8,0.2,0.0,Model estimate
+bus,924 VICTORIA PARK EXPR,10,19.0,15.6,0.9,0.9,0.1,0.0,Model estimate
+bus,925 DON MILLS EXPRESS,10,42.0,34.1,0.5,0.7,0.5,0.0,Model estimate
+bus,927 HIGHWAY 27 EXPRESS,10,41.0,44.0,0.8,0.9,0.1,0.1,Model estimate
+bus,929 DUFFERIN EXPRESS,10,57.0,51.1,0.7,0.9,0.3,0.0,Model estimate
+bus,935 JANE EXPRESS,10,29.0,42.7,0.3,0.4,0.0,0.7,Model estimate
+bus,939 FINCH EXPRESS,10,84.0,75.6,0.8,0.9,0.2,0.0,Model estimate
+bus,94 WELLESLEY,10,35.0,27.9,0.7,0.9,0.3,0.0,Model estimate
+bus,941 KEELE EXPRESS,10,9.0,16.4,0.1,0.2,0.2,0.7,Model estimate
+bus,945 KIPLING EXPRESS,10,14.0,11.3,0.5,0.5,0.4,0.1,Model estimate
+bus,95 YORK MILLS,10,76.0,66.5,0.5,0.8,0.5,0.0,Model estimate
+bus,952 LAWRENCE WEST EXPR,10,16.0,15.7,0.7,1.0,0.2,0.1,Model estimate
+bus,954 LAWRENCE EAST EXPR,10,8.0,11.4,0.7,0.8,0.0,0.3,Model estimate
+bus,96 WILSON,10,72.0,65.9,0.7,0.8,0.2,0.1,Model estimate
+bus,960 STEELES WEST EXPRE,10,49.0,56.7,0.8,0.9,0.0,0.2,Model estimate
+bus,97 YONGE,10,44.0,39.8,0.8,0.9,0.2,0.0,Model estimate
+bus,98 WILLOWDALE-SENLAC,10,11.0,13.9,0.8,0.9,0.0,0.2,Model estimate
+bus,984 SHEPPARD WEST EXPR,10,12.0,8.7,0.6,0.7,0.4,0.0,Model estimate
+bus,985 SHEPPARD EAST EXPR,10,14.0,9.9,0.6,0.9,0.4,0.0,Model estimate
+bus,986 SCARBOROUGH EXPRES,10,12.0,14.8,0.6,0.8,0.1,0.3,Model estimate
+bus,989 WESTON EXPRESS,10,14.0,16.9,0.7,0.9,0.1,0.2,Model estimate
+bus,995 YORK MILLS EXPRESS,10,29.0,27.8,0.6,0.9,0.2,0.2,Model estimate
+bus,996 WILSON EXPRESS,10,44.0,34.4,0.7,0.7,0.3,0.0,Model estimate
+streetcar,301 QUEEN NIGHT,10,9.0,16.2,0.4,0.8,0.0,0.6,Model estimate
+streetcar,501 QUEEN,10,157.0,190.2,1.0,1.0,0.0,0.0,Model estimate
+streetcar,503 KINGSTON ROAD,10,85.0,57.2,0.3,0.4,0.7,0.0,Model estimate
+streetcar,504 KING,10,183.0,159.3,0.6,0.7,0.4,0.0,Model estimate
+streetcar,505 DUNDAS,10,131.0,139.7,0.6,1.0,0.2,0.2,Model estimate
+streetcar,506 CARLTON,10,116.0,129.2,0.8,1.0,0.2,0.0,Model estimate
+streetcar,507 LONG BRANCH,10,32.0,42.0,0.5,0.7,0.0,0.5,Model estimate
+streetcar,509 HARBOURFRONT,10,28.0,20.4,0.6,0.8,0.4,0.0,Model estimate
+streetcar,510 SPADINA,10,91.0,67.7,0.2,0.5,0.8,0.0,Model estimate
+streetcar,511 BATHURST,10,41.0,51.7,0.6,0.8,0.0,0.4,Model estimate
+streetcar,512 ST. CLAIR,10,88.0,60.2,0.3,0.4,0.7,0.0,Model estimate

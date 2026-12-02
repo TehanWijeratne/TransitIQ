@@ -1,0 +1,11 @@
+mode,classification,routes,% identical at 100/200/300
+bus,frequency_level,103,67.0
+bus,severity_level,103,99.0
+bus,profile,103,80.6
+bus,"frequency_level: 'high' at 200, still 'high' at 100 and 300",33,66.7
+bus,"severity_level: 'high' at 200, still 'high' at 100 and 300",11,90.9
+streetcar,frequency_level,10,50.0
+streetcar,severity_level,10,90.0
+streetcar,profile,10,80.0
+streetcar,"frequency_level: 'high' at 200, still 'high' at 100 and 300",2,100.0
+streetcar,"severity_level: 'high' at 200, still 'high' at 100 and 300",1,100.0

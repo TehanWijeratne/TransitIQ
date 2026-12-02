@@ -1,0 +1,3 @@
+mode,diversion_records,diversion_minutes,median_minutes,p90_minutes,routes_with_diversions,share_of_records_pct,share_of_minutes_pct,evidence_type
+bus,8246,1007428,65.0,317.0,223,7.332254450392132,41.5333347900242,Observed
+streetcar,2865,129115,25.0,91.0,19,11.078457909593595,28.531936145387686,Observed

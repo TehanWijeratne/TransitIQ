@@ -1,0 +1,8 @@
+date,temp_max_c,hvac,evidence_type
+2025-06-22,34.8,69,Observed
+2025-06-23,36.0,86,Observed
+2025-06-24,35.6,90,Observed
+2026-06-30,34.2,41,Observed
+2026-07-01,36.0,25,Observed
+2026-07-02,34.7,47,Observed
+2026-07-03,35.2,18,Observed

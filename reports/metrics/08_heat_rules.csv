@@ -1,0 +1,7 @@
+evidence_type,rule,description,passed
+Model estimate,F1,First spell: likelihood-ratio p < 0.05 AND AIC improves by >= 4 (both years pooled),True
+Model estimate,F2,First spell: effect > 1 (IRR) when fitted on 2025 alone AND on 2026 alone,True
+Model estimate,F3,"First spell: lower out-of-year MAE on hot days (max >= 30 C) than the temperature-only model, in BOTH directions",False
+Model estimate,T1,"Temperature: slope positive in each year, and the two years' 95 % CIs overlap",True
+Model estimate,T2,"Temperature: lower out-of-year MAE on hot days than the naive baseline (training-year hot-day mean), in BOTH directions",False
+Model estimate,T3,"Temperature: out-of-year 80 % interval coverage on hot days >= 70 %, in BOTH directions",False

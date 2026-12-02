@@ -1,0 +1,14 @@
+# TransitIQ dashboard theme (reference design): grey-green canvas, white frame, near-black ink, green accent.
+[theme]
+base = "light"
+primaryColor = "#111111"
+backgroundColor = "#E9EBE8"
+secondaryBackgroundColor = "#F7F7F6"
+textColor = "#111111"
+font = "sans serif"
+
+[server]
+headless = true
+
+[browser]
+gatherUsageStats = false

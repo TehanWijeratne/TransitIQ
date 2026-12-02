@@ -221,3 +221,19 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ---------------------------------------------------------------- TransitIQ
+# Raw and processed data are rebuilt with `python -m src.data.download` and `python -m src.data.clean`
+data/raw/ttc/
+data/raw/weather/
+data/processed/
+# The Kaggle case-study file is not redistributed; download it from Kaggle
+data/raw/*.csv
+# Saved forecasting models are rebuilt by `python -m src.modelling.train`
+models/*.pkl
+models/*.joblib
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

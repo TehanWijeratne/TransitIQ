@@ -1,0 +1,110 @@
+{
+  "network": {
+    "selected_model": "Neg. binomial GLM",
+    "best_baseline": "Baseline: training weekday average",
+    "comparisons_MAE_diff_[est, ci_low, ci_high]": {
+      "Neg. binomial GLM vs Baseline: training weekday average": [
+        -6.690093394698317,
+        -11.558249259058595,
+        -1.8171377773827941
+      ],
+      "Neg. binomial GLM (no same-day weather) vs Baseline: training weekday average": [
+        -5.697665863956268,
+        -9.022379918442295,
+        -2.190490975125731
+      ],
+      "NB with vs without same-day weather": [
+        -0.9924275307420487,
+        -3.834892208693823,
+        1.3134641284742923
+      ]
+    },
+    "intervals": {
+      "NB 80% interval coverage": 0.8421052631578947,
+      "NB 95% interval coverage": 0.9703947368421053,
+      "chosen model 80% empirical interval coverage": 0.8322368421052632,
+      "chosen model 80% empirical half-width": 48.26453992649982
+    }
+  },
+  "bus": {
+    "selected_model": "Neg. binomial GLM",
+    "best_baseline": "Baseline: training weekday average",
+    "comparisons_MAE_diff_[est, ci_low, ci_high]": {
+      "Neg. binomial GLM vs Baseline: training weekday average": [
+        -6.248320188387399,
+        -9.853585885046765,
+        -2.8176994859105826
+      ],
+      "Neg. binomial GLM (no same-day weather) vs Baseline: training weekday average": [
+        -5.63480475687846,
+        -8.029080115256408,
+        -3.4618086121927845
+      ],
+      "NB with vs without same-day weather": [
+        -0.6135154315089376,
+        -2.542014011541821,
+        1.1846622648307952
+      ]
+    },
+    "intervals": {
+      "NB 80% interval coverage": 0.8125,
+      "NB 95% interval coverage": 0.9473684210526315,
+      "chosen model 80% empirical interval coverage": 0.8026315789473685,
+      "chosen model 80% empirical half-width": 39.06097604709131
+    }
+  },
+  "streetcar": {
+    "selected_model": "Baseline: same weekday, last 4 weeks",
+    "best_baseline": "Baseline: same weekday, last 4 weeks",
+    "comparisons_MAE_diff_[est, ci_low, ci_high]": {
+      "Neg. binomial GLM vs Baseline: same weekday, last 4 weeks": [
+        -0.94495064434236,
+        -2.120043797062613,
+        -0.060943396412985795
+      ],
+      "Neg. binomial GLM (no same-day weather) vs Baseline: same weekday, last 4 weeks": [
+        -0.8554120940581108,
+        -1.7970343144940721,
+        -0.014736552548069522
+      ],
+      "NB with vs without same-day weather": [
+        -0.08953855028424924,
+        -0.4353949900744258,
+        0.19255852602715895
+      ]
+    },
+    "intervals": {
+      "NB 80% interval coverage": 0.8947368421052632,
+      "NB 95% interval coverage": 0.9868421052631579,
+      "chosen model 80% empirical interval coverage": 0.8125,
+      "chosen model 80% empirical half-width": 11.850000000000001
+    }
+  },
+  "subway": {
+    "selected_model": "Neg. binomial GLM",
+    "best_baseline": "Baseline: training weekday average",
+    "comparisons_MAE_diff_[est, ci_low, ci_high]": {
+      "Neg. binomial GLM vs Baseline: training weekday average": [
+        -3.772609621159945,
+        -4.877588577612261,
+        -2.7065625319580873
+      ],
+      "Neg. binomial GLM (no same-day weather) vs Baseline: training weekday average": [
+        -3.6743704805368815,
+        -4.785063541177859,
+        -2.53420892361902
+      ],
+      "NB with vs without same-day weather": [
+        -0.09823914062306355,
+        -0.5587556488381054,
+        0.30409336691120914
+      ]
+    },
+    "intervals": {
+      "NB 80% interval coverage": 0.8322368421052632,
+      "NB 95% interval coverage": 0.9671052631578947,
+      "chosen model 80% empirical interval coverage": 0.7993421052631579,
+      "chosen model 80% empirical half-width": 17.679324611937172
+    }
+  }
+}

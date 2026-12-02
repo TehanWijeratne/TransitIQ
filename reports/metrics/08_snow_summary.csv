@@ -1,0 +1,15 @@
+evidence_type,uncertainty_layer,quantity,estimate,low_95,low_80,high_80,high_95,note,day_type
+Model estimate,1. model uncertainty,"Expected incidents, comparable ordinary day",181.2722940072672,178.11236421919648,179.25590221194332,183.47253798574326,184.6842984997248,,weekday
+Model estimate,1. model uncertainty,"Expected incidents, same days with heavy snow",343.26764241130115,305.51457902365587,317.98830130881925,372.24464880746825,386.12804477676417,,weekday
+Model estimate,1. model uncertainty,Expected EXTRA incidents on a heavy-snow day,161.99534840403388,124.67186263075047,136.83010675802606,190.75222849625433,204.67518832290423,,weekday
+Model estimate,2. + day-to-day variation,Incidents on one heavy-snow day (parameters fixed),335.0,229.0,262.0,430.0,490.0,Spread from normal daily variation and the range of comparable days only,weekday
+Model estimate,1+2. model + day-to-day,Incidents on one heavy-snow day,338.0,223.0,257.0,435.0,498.0,,weekday
+Model estimate,1+2+3. all sources,Incidents on one heavy-snow day,336.0,212.0,252.0,443.0,511.0500000000002,Heavy-snow effect resampled over the 8 observed storm days,weekday
+Model estimate,Check: storm-to-storm spread,Each observed storm's multiplier applied to a comparable day (min / median / max),339.8106138890051,233.552014082703,,,501.49424621413476,8 storms: multipliers 1.29 to 2.77; 5 of 8 storm days inside the model's 95 % interval,weekday
+Model estimate,1. model uncertainty,"Expected incidents, comparable ordinary day",139.70202251870282,135.9854795907144,137.2361326097534,142.20851930083754,143.5792722277939,,weekend
+Model estimate,1. model uncertainty,"Expected incidents, same days with heavy snow",264.54778526807354,235.56683327400717,244.62467705139025,287.17762696824815,298.5297955122036,,weekend
+Model estimate,1. model uncertainty,Expected EXTRA incidents on a heavy-snow day,124.84576274937073,96.147266417375,105.17853805897018,147.2129957467548,157.93403328050297,,weekend
+Model estimate,2. + day-to-day variation,Incidents on one heavy-snow day (parameters fixed),258.0,161.0,189.0,346.0,390.0250000000001,Spread from normal daily variation and the range of comparable days only,weekend
+Model estimate,1+2. model + day-to-day,Incidents on one heavy-snow day,258.0,162.0,188.0,346.0,398.0,,weekend
+Model estimate,1+2+3. all sources,Incidents on one heavy-snow day,256.0,155.0,183.0,354.0,409.0,Heavy-snow effect resampled over the 8 observed storm days,weekend
+Model estimate,Check: storm-to-storm spread,Each observed storm's multiplier applied to a comparable day (min / median / max),261.88353986248364,179.9926950191414,,,386.4890708273282,8 storms: multipliers 1.29 to 2.77; 5 of 8 storm days inside the model's 95 % interval,weekend

@@ -1,0 +1,45 @@
+{
+  "downloaded_at": "2026-12-01T23:18:39",
+  "files": [
+    {
+      "file": "ttc/ttc_bus_delays_2025plus.csv",
+      "url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/dataset/e271cdae-8788-4980-96ce-6a5c95bc6618/resource/b5725365-9252-4bfe-b6f4-cda7ddf74341/download/ttc-bus-delay-data-since-2025.csv",
+      "bytes": 10481099
+    },
+    {
+      "file": "ttc/ttc_streetcar_delays_2025plus.csv",
+      "url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/dataset/b68cb71b-44a7-4394-97e2-5d2f41462a5d/resource/cf2fdd12-6f0e-4644-aae7-0bbfc31df031/download/ttc-streetcar-delay-data-since-2025.csv",
+      "bytes": 2056469
+    },
+    {
+      "file": "ttc/ttc_subway_delays_2025plus.csv",
+      "url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/dataset/996cfe8d-fb35-40ce-b569-698d51fc683b/resource/0b6e5c52-e993-46d6-8d74-8602ee224457/download/ttc-subway-delay-data-since-2025.csv",
+      "bytes": 3420249
+    },
+    {
+      "file": "ttc/ttc_bus_codes.csv",
+      "url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/dataset/e271cdae-8788-4980-96ce-6a5c95bc6618/resource/874ae66c-9f6f-443f-91e0-1d37d416e0d8/download/code-descriptions.csv",
+      "bytes": 1340
+    },
+    {
+      "file": "ttc/ttc_streetcar_codes.csv",
+      "url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/dataset/b68cb71b-44a7-4394-97e2-5d2f41462a5d/resource/06d13be4-a8b7-4365-ac68-2169de8e0630/download/code-descriptions.csv",
+      "bytes": 2791
+    },
+    {
+      "file": "ttc/ttc_subway_codes.csv",
+      "url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/dataset/996cfe8d-fb35-40ce-b569-698d51fc683b/resource/b2d8f5e0-0997-46b5-8abd-caa685a0290b/download/code-descriptions.csv",
+      "bytes": 5610
+    },
+    {
+      "file": "weather/eccc_pearson_daily_2025.csv",
+      "url": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=51459&Year=2025&Month=1&Day=1&timeframe=2&submit=Download+Data",
+      "bytes": 64518
+    },
+    {
+      "file": "weather/eccc_pearson_daily_2026.csv",
+      "url": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=51459&Year=2026&Month=1&Day=1&timeframe=2&submit=Download+Data",
+      "bytes": 63513
+    }
+  ]
+}

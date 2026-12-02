@@ -1,0 +1,47 @@
+group,check,expected,actual,passed
+row counts,dim.[date],669,669,True
+row counts,dim.weather,669,669,True
+row counts,dim.mode,3,3,True
+row counts,dim.line,283,283,True
+row counts,dim.cause,307,307,True
+row counts,dim.station,77,77,True
+row counts,fact.incident,188939,188939,True
+row counts,fact.daily_mode,2007,2007,True
+relationships,fact.incident.date_key orphans,0,0,True
+relationships,fact.incident.mode_key orphans,0,0,True
+relationships,fact.incident.line_key orphans,0,0,True
+relationships,fact.incident.cause_key orphans,0,0,True
+relationships,fact.incident.station_key orphans,0,0,True
+relationships,dim.weather dates without dim.date,0,0,True
+relationships,subway line keys point to subway lines,0,0,True
+relationships,stations only on subway incidents,0,0,True
+relationships,foreign keys untrusted or disabled,0,0,True
+nulls,incident line missing,2650,2650,True
+nulls,incident station missing,140976,140976,True
+nulls,incident bound missing,48069,48069,True
+nulls,incidents with NULL cause code,1,1,True
+nulls,dates with holiday_name,18,18,True
+nulls,weather snow_on_ground_cm missing,121,121,True
+nulls,weather gust_max_kmh missing,142,142,True
+nulls,daily median_delay_nonzero missing,0,0,True
+aggregates,sum min_delay,3009936,3009936,True
+aggregates,sum min_gap,4627755,4627755,True
+aggregates,is_severe count,16481,16481,True
+aggregates,is_diversion count,11111,11111,True
+aggregates,is_zero_delay count,53650,53650,True
+aggregates,is_peak count,54929,54929,True
+aggregates,is_weather_cause count,2021,2021,True
+aggregates,is_replacement_bus count,2793,2793,True
+aggregates,flag_gap_lt_delay count,1882,1882,True
+aggregates,severity band counts identical,True,True,True
+aggregates,per-line incident counts & minutes identical (all lines),0,0,True
+aggregates,daily_mode rows matching on date x mode,2007,2007,True
+aggregates,daily_mode incident counts differing,0,0,True
+aggregates,daily_mode total = incident total,188939,188939,True
+aggregates,"weather sums (temp, rain, snow, precip)","[np.float64(6620.1), np.float64(1284.5), np.float64(303.8), np.float64(1533.8)]","[6620.1, 1284.5, 303.8, 1533.8]",True
+KPI views,vw_mode_kpis vs Python (All incidents): max abs difference,0.0,0.0,True
+KPI views,vw_mode_kpis vs Python (Excluding diversions): max abs difference,0.0,0.0,True
+KPI views,vw_line_kpis lines matched,280,280,True
+KPI views,"vw_line_kpis vs Python: max abs difference (all metrics, all lines)",0.0,3.979039320256561e-13,True
+KPI views,vw_station_kpis vs Python: max abs difference,0.0,1.4210854715202004e-14,True
+KPI views,vw_monthly_mode totals = incident totals (count and excl-diversion minutes),True,True,True

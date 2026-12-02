@@ -1,0 +1,29 @@
+variant,mode,measure,spearman_rho,top10_overlap,routes
+include diversions,bus,incidents_per_day,0.9973550810191016,9,133
+include diversions,bus,over30_rate_pct,0.7554297857084064,8,133
+include diversions,bus,p90_delay,0.8631244498565998,5,133
+include diversions,streetcar,incidents_per_day,0.9727272727272729,10,11
+include diversions,streetcar,over30_rate_pct,0.9454545454545454,10,11
+include diversions,streetcar,p90_delay,0.8858447488584477,9,11
+exclude delays > 120 min,bus,incidents_per_day,0.9999566408032423,10,133
+exclude delays > 120 min,bus,over30_rate_pct,0.9404841245572176,9,133
+exclude delays > 120 min,bus,p90_delay,0.9977751554934003,9,133
+exclude delays > 120 min,streetcar,incidents_per_day,1.0,10,11
+exclude delays > 120 min,streetcar,over30_rate_pct,0.9818181818181818,10,11
+exclude delays > 120 min,streetcar,p90_delay,0.995433789954338,10,11
+exclude replacement-bus records,bus,incidents_per_day,1.0,10,133
+exclude replacement-bus records,bus,over30_rate_pct,1.0,10,133
+exclude replacement-bus records,bus,p90_delay,1.0,10,133
+exclude replacement-bus records,streetcar,incidents_per_day,0.9818181818181818,10,11
+exclude replacement-bus records,streetcar,over30_rate_pct,0.8090909090909091,9,11
+exclude replacement-bus records,streetcar,p90_delay,0.8154918651649875,9,11
+2025 vs 2026,bus,incidents_per_day,0.9353753436030315,5,132
+2025 vs 2026,bus,over30_rate_pct,0.47519546133492074,8,132
+2025 vs 2026,bus,severe_rate_pct,0.799125959803641,6,132
+2025 vs 2026,bus,extreme_rate_pct,0.34107038165959874,1,132
+2025 vs 2026,bus,p90_delay,0.9336337698932319,9,132
+2025 vs 2026,streetcar,incidents_per_day,0.990909090909091,10,11
+2025 vs 2026,streetcar,over30_rate_pct,0.44545454545454555,9,11
+2025 vs 2026,streetcar,severe_rate_pct,0.5272727272727273,9,11
+2025 vs 2026,streetcar,extreme_rate_pct,0.14545454545454548,9,11
+2025 vs 2026,streetcar,p90_delay,0.0,9,11

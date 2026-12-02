@@ -1,0 +1,9 @@
+evidence_type,date,weekday_num,snow_cm,actual_incidents,model_expected,model_95_low,model_95_high,model_expected_without_snow,inside_95_interval,storm_multiplier
+Observed,2025-02-08,5,12.6,165,236.0,166.0,317.0,124.6,False,1.32
+Observed,2025-02-12,2,14.0,226,318.2,226.0,425.0,168.0,True,1.35
+Observed,2025-02-13,3,12.4,358,384.0,274.0,512.0,202.8,True,1.77
+Observed,2025-02-16,6,17.0,286,215.3,151.0,290.0,113.7,True,2.52
+Observed,2025-12-10,2,10.0,260,382.1,272.0,509.0,201.8,False,1.29
+Observed,2025-12-26,4,12.0,197,188.0,131.0,254.0,99.3,True,1.98
+Observed,2026-01-15,3,20.2,519,355.3,253.0,474.0,187.6,False,2.77
+Observed,2026-01-25,6,46.2,293,253.2,179.0,340.0,133.7,True,2.19
