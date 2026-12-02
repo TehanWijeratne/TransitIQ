@@ -216,7 +216,7 @@ More detail on how the dashboard is built is in [`docs/dashboard.md`](docs/dashb
 You need **Python 3.12** and an internet connection for the data download. SQL Server is optional.
 
 ```powershell
-git clone <repository-url> TransitIQ
+git clone https://github.com/TehanWijeratne/TransitIQ.git
 cd TransitIQ
 py -3.12 -m venv .venv
 .\.venv\Scripts\Activate.ps1          # macOS/Linux: source .venv/bin/activate
